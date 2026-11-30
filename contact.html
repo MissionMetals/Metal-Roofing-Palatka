@@ -12,7 +12,118 @@
 <p>Tap the number to call from your phone. Have your address and a rough idea of your roof (home, barn, shop) ready.</p>
 <p class="note">When you call, your details may be shared with an independent licensed installer serving Palatka and Putnam County.</p>
 </div></section>
-<footer><div class="wrap"><p><strong>Mission Metals Manufacturing</strong> · Serving Palatka &amp; Putnam County, FL · <a href="tel:3527209286">(352) 720-9286</a> · <a href="storm-ready-metal-roofing-palatka.html">Storm guide</a> · <a href="metal-roofing-cost-palatka.html">Cost guide</a></p>
+<!-- Mission Metals quote form: Palatka site.
+     Paste this whole block where you want the form to appear.
+     Sends to Formspree form xeagbzgp, which emails matt@missionmetalsmfg.com. -->
+<section class="mm-quote" id="quote">
+  <style>
+    .mm-quote { max-width: 640px; margin: 2rem auto; padding: 1.5rem; border: 1px solid #d9dde3; border-radius: 10px; background: #fff; font-family: inherit; color: #1f2933; box-sizing: border-box; }
+    .mm-quote * { box-sizing: border-box; }
+    .mm-quote h2 { margin: 0 0 .25rem; font-size: 1.5rem; line-height: 1.25; }
+    .mm-quote .mm-sub { margin: 0 0 1.25rem; color: #52606d; font-size: .95rem; }
+    .mm-quote label { display: block; margin: 0 0 .3rem; font-weight: 600; font-size: .95rem; }
+    .mm-quote .mm-opt { font-weight: 400; color: #7b8794; }
+    .mm-quote input, .mm-quote select, .mm-quote textarea { width: 100%; padding: .7rem .75rem; border: 1px solid #bcc3cc; border-radius: 6px; font: inherit; font-size: 1rem; background: #fff; color: inherit; }
+    .mm-quote input:focus, .mm-quote select:focus, .mm-quote textarea:focus { outline: 2px solid #1f6feb; outline-offset: 1px; border-color: #1f6feb; }
+    .mm-quote .mm-field { margin-bottom: 1rem; }
+    .mm-quote .mm-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; }
+    .mm-quote fieldset { border: 0; padding: 0; margin: 0 0 1rem; }
+    .mm-quote legend { font-weight: 600; font-size: .95rem; margin-bottom: .4rem; padding: 0; }
+    .mm-quote .mm-checks { display: grid; grid-template-columns: 1fr 1fr; gap: .35rem 1rem; }
+    .mm-quote .mm-checks label { font-weight: 400; display: flex; gap: .5rem; align-items: center; margin: 0; }
+    .mm-quote .mm-checks input { width: auto; }
+    .mm-quote button { width: 100%; padding: .9rem; border: 0; border-radius: 6px; background: #1f6feb; color: #fff; font: inherit; font-size: 1.05rem; font-weight: 700; cursor: pointer; }
+    .mm-quote button:hover { background: #1a5fd0; }
+    .mm-quote .mm-fine { margin: .9rem 0 0; font-size: .8rem; color: #616e7c; line-height: 1.45; }
+    .mm-quote .mm-hp { position: absolute; left: -9999px; }
+    @media (max-width: 520px) { .mm-quote .mm-row, .mm-quote .mm-checks { grid-template-columns: 1fr; } }
+  </style>
+
+  <h2>Request a metal roof quote</h2>
+  <p class="mm-sub">Tell us about the project and a licensed local installer will contact you. Prefer to talk? Call <a href="tel:3527209286">(352) 720-9286</a>.</p>
+
+  <form action="https://formspree.io/f/xeagbzgp" method="POST">
+    <input type="hidden" name="_subject" value="New quote request: Palatka site">
+    <input type="hidden" name="source_site" value="palatka">
+    <input type="text" name="_gotcha" class="mm-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+    <div class="mm-row">
+      <div class="mm-field">
+        <label for="mm-name-palatka">Name</label>
+        <input id="mm-name-palatka" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div class="mm-field">
+        <label for="mm-phone-palatka">Phone</label>
+        <input id="mm-phone-palatka" name="phone" type="tel" autocomplete="tel" required>
+      </div>
+    </div>
+
+    <div class="mm-field">
+      <label for="mm-email-palatka">Email <span class="mm-opt">(optional)</span></label>
+      <input id="mm-email-palatka" name="email" type="email" autocomplete="email">
+    </div>
+
+    <div class="mm-field">
+      <label for="mm-address-palatka">Property address or nearest town</label>
+      <input id="mm-address-palatka" name="property_location" type="text" autocomplete="street-address" placeholder="e.g. Palatka, FL" required>
+    </div>
+
+    <fieldset>
+      <legend>What needs a roof? <span class="mm-opt">(check all that apply)</span></legend>
+      <div class="mm-checks">
+        <label><input type="checkbox" name="needs_house" value="Yes"> House</label>
+        <label><input type="checkbox" name="needs_manufactured_home" value="Yes"> Mobile / manufactured home</label>
+        <label><input type="checkbox" name="needs_barn" value="Yes"> Barn or pole barn</label>
+        <label><input type="checkbox" name="needs_shop" value="Yes"> Shop or garage</label>
+        <label><input type="checkbox" name="needs_commercial" value="Yes"> Church or commercial</label>
+        <label><input type="checkbox" name="needs_other" value="Yes"> Other</label>
+      </div>
+    </fieldset>
+
+    <div class="mm-row">
+      <div class="mm-field">
+        <label for="mm-current-palatka">Current roof</label>
+        <select id="mm-current-palatka" name="current_roof">
+          <option value="">Choose one</option>
+          <option>Shingles</option>
+          <option>Metal</option>
+          <option>Flat or rolled roofing</option>
+          <option>Nothing yet (new building)</option>
+          <option>Not sure</option>
+        </select>
+      </div>
+      <div class="mm-field">
+        <label for="mm-timing-palatka">When do you need it?</label>
+        <select id="mm-timing-palatka" name="timing">
+          <option value="">Choose one</option>
+          <option>As soon as possible (leak or damage)</option>
+          <option>Within 1 to 3 months</option>
+          <option>Within 6 months</option>
+          <option>Just pricing it out</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="mm-field">
+      <label for="mm-contact-palatka">Best way to reach you</label>
+      <select id="mm-contact-palatka" name="preferred_contact">
+        <option>Call</option>
+        <option>Text</option>
+        <option>Email</option>
+      </select>
+    </div>
+
+    <div class="mm-field">
+      <label for="mm-notes-palatka">Anything else? <span class="mm-opt">(optional)</span></label>
+      <textarea id="mm-notes-palatka" name="notes" rows="4" placeholder="Approximate size, a color you like, an insurance deadline, HOA or historic district..."></textarea>
+    </div>
+
+    <button type="submit">Request my quote</button>
+    <p class="mm-fine">Mission Metals Manufacturing makes and supplies the metal roofing. It does not install roofs. We pass your request to an independent, licensed Florida roofing contractor who inspects the roof, gives you a written estimate and contracts with you directly.</p>
+  </form>
+</section>
+
+<footer><div class="wrap"><p><strong>Mission Metals Manufacturing</strong> · Serving Palatka &amp; Putnam County, FL · <a href="tel:3527209286">(352) 720-9286</a> · <a href="storm-ready-metal-roofing-palatka.html">Storm guide</a> · <a href="metal-roofing-cost-palatka.html">Cost guide</a> · <a href="metal-roof-palatka-historic-district.html">Historic district guide</a></p>
 <p>Mission Metals Manufacturing supplies metal roofing, trim and accessories. Roof installation is performed by independent, licensed Florida roofing contractors who contract directly with the homeowner. Mission Metals Manufacturing is not a roofing contractor. <!-- PARTNER: Installer partner: {{INSTALLER_NAME}}, FL License #{{INSTALLER_LICENSE}} --></p>
 <p>&copy; 2026 Mission Metals Manufacturing · Company info: <a href="https://missionmetalsmfg.com/" rel="noopener">missionmetalsmfg.com</a></p></div></footer>
 <a class="call mobilecall" href="tel:3527209286">Call (352) 720-9286</a></body></html>
